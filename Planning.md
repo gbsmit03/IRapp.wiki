@@ -1,7 +1,8 @@
 ### Feature Planning
 Need to support the following remote features 
 * Remote control features 
-  * powerchannel up/down
+  * power
+  * channel up/down
   * volumne up/down
   * mute
   * source/input
